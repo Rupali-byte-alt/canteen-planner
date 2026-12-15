@@ -1,0 +1,6 @@
+,prep_units,stockout_rate_pct,waste_pct,waste_cost,shortage_cost,total_cost
+P0 actual logged prep (current manager),109993.0,25.7,21.7,627292.2,263182.5,890474.7
+P1 heuristic: rolling mean x 1.10,94652.0,40.5,13.6,340303.4,441629.6,781933.0
+"P2 newsvendor, naive model",92657.0,42.9,12.1,250998.8,494857.5,745856.3
+"P2 newsvendor, censoring-aware model",96054.0,36.5,13.6,294757.3,430256.0,725013.3
+P3 lean (shortage cost x0.5),87071.0,50.2,9.3,185298.6,603776.6,789075.2

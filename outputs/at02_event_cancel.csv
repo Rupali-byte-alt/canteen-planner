@@ -1,0 +1,15 @@
+service_date,item_id,event_name,prep_event_on,prep_event_cancelled,change
+2026-09-08,BAJJI,Sports Day,85.0,73.0,-12.0
+2026-09-14,BAJJI,Cultural Night,100.0,74.0,-26.0
+2026-09-08,COLD_COFFEE,Sports Day,115.0,88.0,-27.0
+2026-09-14,COLD_COFFEE,Cultural Night,137.0,95.0,-42.0
+2026-09-08,FRUIT_SALAD,Sports Day,52.0,43.0,-9.0
+2026-09-14,FRUIT_SALAD,Cultural Night,49.0,42.0,-7.0
+2026-09-08,MEDU_VADA,Sports Day,115.0,91.0,-24.0
+2026-09-14,MEDU_VADA,Cultural Night,151.0,103.0,-48.0
+2026-09-08,SAMOSA,Sports Day,173.0,122.0,-51.0
+2026-09-14,SAMOSA,Cultural Night,159.0,122.0,-37.0
+2026-09-08,TEA,Sports Day,187.0,138.0,-49.0
+2026-09-14,TEA,Cultural Night,170.0,127.0,-43.0
+2026-09-08,VEG_SANDWICH,Sports Day,107.0,87.0,-20.0
+2026-09-14,VEG_SANDWICH,Cultural Night,152.0,103.0,-49.0

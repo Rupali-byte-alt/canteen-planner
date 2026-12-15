@@ -1,0 +1,4 @@
+service_date,item_id,units_prepared,units_sold,mu_naive,mu_aware,p50,p90,true_demand
+2026-09-16,VEG_MEALS,215,215,174.2,182.4,180.0,228.0,394
+2026-09-18,BIRYANI,255,255,195.5,199.7,198.0,244.0,367
+2026-08-18,VEG_MEALS,220,220,192.7,193.3,191.0,241.0,365

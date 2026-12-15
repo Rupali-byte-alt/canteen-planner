@@ -1,0 +1,5 @@
+shortage_penalty_multiplier,avg_prep_per_item_service,prep_units,stockout_rate_pct,waste_pct,waste_cost,shortage_cost,total_cost
+0.5,72.3,87071,50.2,9.3,185298.6,301888.3,487186.9
+1.0,79.8,96054,36.5,13.6,294757.3,430256.0,725013.3
+2.0,87.3,105117,25.4,18.2,431051.5,595314.2,1026365.7
+3.0,91.6,110314,20.0,20.9,520062.8,717214.8,1237277.6
