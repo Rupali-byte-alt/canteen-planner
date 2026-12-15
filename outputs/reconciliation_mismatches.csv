@@ -1,0 +1,45 @@
+service_date,day_of_week,meal_slot,item_id,item_name,units_prepared,units_sold,leftover_units,other_disposal_units,price_band,unit_price,event_flag,event_name,event_status,day_type,rain_mm,temp_c,stockout_flag,sold_out_time,unusual_closure_flag,manager_note,leftover_missing,expected_prepared,recon_ok,recon_diff
+2024-08-19,Monday,lunch,CHAPATI_KURMA,Chapati Kurma,55,49,7.0,0,mid,60.0,0,,,weekday,0.0,34.3,0,,0,,0,56.0,0,-1.0
+2024-08-28,Wednesday,lunch,EGG_FRIED_RICE,Egg Fried Rice,105,67,35.0,0,high,92.0,0,,,weekday,2.6,31.2,0,,0,,0,102.0,0,3.0
+2024-10-10,Thursday,snacks,TEA,Masala Tea,250,131,116.0,0,low,12.0,0,,,weekday,0.0,30.8,0,,0,,0,247.0,0,3.0
+2024-10-23,Wednesday,lunch,VEG_MEALS,Veg Meals,280,173,110.0,0,high,77.0,0,,,weekday,1.8,30.4,0,,0,,0,283.0,0,-3.0
+2024-11-07,Thursday,snacks,MEDU_VADA,Medu Vada,115,61,56.0,0,low,12.0,0,,,exam_week,0.0,30.6,0,,0,,0,117.0,0,-2.0
+2024-11-13,Wednesday,breakfast,POORI,Poori Masala,45,29,13.0,0,mid,48.0,0,,,exam_week,0.0,30.0,0,,0,,0,42.0,0,3.0
+2024-12-09,Monday,snacks,BAJJI,Chilli Bajji,23,23,2.0,0,low,20.0,0,,,vacation,12.5,26.5,1,17:03,0,,0,25.0,0,-2.0
+2024-12-16,Monday,snacks,COLD_COFFEE,Cold Coffee,19,14,8.0,0,mid,41.0,0,,,vacation,0.0,26.8,0,,0,,0,22.0,0,-3.0
+2025-04-16,Wednesday,lunch,VEG_MEALS,Veg Meals,215,155,59.0,0,high,77.0,0,,,exam_week,0.0,31.2,0,,0,,0,214.0,0,1.0
+2025-05-06,Tuesday,breakfast,IDLI,Idli (plate),65,51,13.0,0,low,29.0,0,,,vacation,0.0,36.4,0,,0,,0,64.0,0,1.0
+2025-05-12,Monday,snacks,COLD_COFFEE,Cold Coffee,32,26,9.0,0,mid,41.0,0,,,vacation,0.0,38.1,0,,0,,0,35.0,0,-3.0
+2025-05-31,Saturday,lunch,VEG_MEALS,Veg Meals,65,43,26.0,0,high,77.0,0,,,vacation,0.0,37.1,0,,0,,0,69.0,0,-4.0
+2025-07-03,Thursday,lunch,BIRYANI,Chicken Biryani,60,59,5.0,0,high,130.0,0,,,vacation,3.7,36.9,0,,0,,0,64.0,0,-4.0
+2025-07-11,Friday,lunch,BIRYANI,Chicken Biryani,60,60,3.0,0,high,130.0,0,,,vacation,0.0,36.0,1,14:05,0,,0,63.0,0,-3.0
+2025-08-06,Wednesday,breakfast,PONGAL,Ven Pongal,70,61,7.0,0,mid,45.0,0,,,weekday,0.0,32.3,0,,0,,0,68.0,0,2.0
+2025-08-08,Friday,lunch,BIRYANI,Chicken Biryani,275,275,2.0,0,high,130.0,0,,,weekday,0.0,34.2,1,13:40,0,,0,277.0,0,-2.0
+2025-08-13,Wednesday,breakfast,POORI,Poori Masala,70,23,50.0,0,mid,48.0,0,,,weekday,0.0,33.8,0,,0,,0,73.0,0,-3.0
+2025-08-27,Wednesday,breakfast,DOSA,Masala Dosa,140,61,78.0,0,mid,59.0,0,,,weekday,0.0,30.9,0,,0,,0,139.0,0,1.0
+2025-09-24,Wednesday,snacks,FRUIT_SALAD,Fruit Salad Cup,31,31,4.0,0,mid,46.0,0,,,weekday,0.0,35.7,1,16:36,0,,0,35.0,0,-4.0
+2025-09-30,Tuesday,snacks,BAJJI,Chilli Bajji,110,78,29.0,0,low,20.0,0,,,weekday,0.0,34.9,0,,0,,0,107.0,0,3.0
+2025-10-06,Monday,breakfast,DOSA,Masala Dosa,100,84,13.0,0,mid,59.0,0,,,weekday,2.9,29.9,0,,0,,0,97.0,0,3.0
+2025-10-10,Friday,snacks,BAJJI,Chilli Bajji,110,53,54.0,0,low,20.0,0,,,weekday,0.0,29.6,0,,0,,0,107.0,0,3.0
+2025-10-25,Saturday,snacks,VEG_SANDWICH,Veg Sandwich,45,42,1.0,0,mid,49.0,0,,,saturday,3.9,32.0,0,,0,,0,43.0,0,2.0
+2025-10-29,Wednesday,lunch,VEG_MEALS,Veg Meals,175,169,7.0,0,high,77.0,0,,,exam_week,18.2,30.8,0,,0,,0,176.0,0,-1.0
+2025-11-05,Wednesday,snacks,SAMOSA,Samosa,105,90,12.0,0,low,15.0,0,,,exam_week,9.9,29.6,0,,0,,0,102.0,0,3.0
+2025-11-08,Saturday,breakfast,DOSA,Masala Dosa,75,57,20.0,0,mid,59.0,0,,,exam_week,0.0,26.7,0,,0,,0,77.0,0,-2.0
+2025-12-08,Monday,lunch,VEG_MEALS,Veg Meals,65,65,4.0,0,high,77.0,0,,,vacation,0.0,29.7,1,14:09,0,,0,69.0,0,-4.0
+2025-12-13,Saturday,snacks,SAMOSA,Samosa,38,30,10.0,0,low,15.0,0,,,vacation,0.0,25.5,0,,0,,0,40.0,0,-2.0
+2025-12-22,Monday,lunch,EGG_FRIED_RICE,Egg Fried Rice,26,21,9.0,0,high,92.0,0,,,vacation,4.1,28.0,0,,0,,0,30.0,0,-4.0
+2026-01-23,Friday,snacks,COLD_COFFEE,Cold Coffee,80,51,28.0,0,mid,41.0,0,,,weekday,0.0,28.4,0,,0,,0,79.0,0,1.0
+2026-01-29,Thursday,lunch,CURD_RICE,Curd Rice,100,39,65.0,0,mid,49.0,0,,,weekday,0.0,24.9,0,,0,,0,104.0,0,-4.0
+2026-02-07,Saturday,lunch,EGG_FRIED_RICE,Egg Fried Rice,80,65,16.0,0,high,92.0,0,,,saturday,0.0,30.7,0,,0,,0,81.0,0,-1.0
+2026-02-17,Tuesday,snacks,SAMOSA,Samosa,135,91,42.0,0,low,15.0,0,,,weekday,0.0,30.7,0,,0,,0,133.0,0,2.0
+2026-02-23,Monday,lunch,VEG_MEALS,Veg Meals,260,177,86.0,0,high,77.0,0,,,weekday,0.0,29.3,0,,0,,0,263.0,0,-3.0
+2026-03-14,Saturday,lunch,VEG_MEALS,Veg Meals,150,139,12.0,0,high,77.0,0,,,saturday,0.0,31.7,0,,0,,0,151.0,0,-1.0
+2026-03-20,Friday,lunch,EGG_FRIED_RICE,Egg Fried Rice,95,82,17.0,0,high,92.0,0,,,weekday,0.0,30.3,0,,0,,0,99.0,0,-4.0
+2026-06-15,Monday,snacks,TEA,Masala Tea,60,17,42.0,0,low,12.0,0,,,vacation,0.0,39.1,0,,0,,0,59.0,0,1.0
+2026-07-17,Friday,snacks,COLD_COFFEE,Cold Coffee,40,40,3.0,0,mid,41.0,0,,,vacation,1.5,36.5,1,17:47,0,,0,43.0,0,-3.0
+2026-07-22,Wednesday,snacks,SAMOSA,Samosa,35,33,0.0,0,low,15.0,0,,,vacation,0.0,34.0,0,,0,,0,33.0,0,2.0
+2026-07-23,Thursday,breakfast,PONGAL,Ven Pongal,39,26,16.0,0,mid,45.0,0,,,vacation,23.0,34.9,0,,0,,0,42.0,0,-3.0
+2026-07-31,Friday,snacks,TEA,Masala Tea,175,80,99.0,0,low,12.0,0,,,weekday,0.0,34.9,0,,0,,0,179.0,0,-4.0
+2026-08-13,Thursday,lunch,EGG_FRIED_RICE,Egg Fried Rice,110,63,51.0,0,high,92.0,0,,,weekday,0.0,35.4,0,,0,,0,114.0,0,-4.0
+2026-09-10,Thursday,lunch,CURD_RICE,Curd Rice,75,75,1.0,0,mid,49.0,0,,,weekday,0.0,33.4,1,14:18,0,,0,76.0,0,-1.0
+2026-09-17,Thursday,lunch,EGG_FRIED_RICE,Egg Fried Rice,90,71,21.0,0,high,92.0,0,,,weekday,7.0,33.0,0,,0,,0,92.0,0,-2.0

@@ -1,0 +1,34 @@
+Raw rows: 10404, columns: 21
+
+meal_slot: 6 spellings -> 3 after lowercasing
+
+item_name: 62 spellings -> 16 (rebuilt from item_id + item master)
+
+Missing values per column:
+leftover_units       20
+event_name        10240
+event_status      10240
+sold_out_time      7639
+manager_note      10239
+
+Reconciliation mismatches (leftover entered but numbers do not add up): 44 rows (0.42%)
+
+Rows with missing leftover (cannot be checked): 20
+
+Censored rows (sold == prepared): 2918 (28.0%)
+
+Stock-out flag recorded by staff: 2765; sold-out rows with NO flag: 152
+
+Stock-out rate by item (top 5):
+item_id
+FRUIT_SALAD     0.376
+MEDU_VADA       0.355
+CURD_RICE       0.329
+VEG_MEALS       0.325
+VEG_SANDWICH    0.310
+
+Negative values: 0
+
+Duplicate (date, slot, item) rows: 0
+
+Unusual closure rows (for manager override): 24
