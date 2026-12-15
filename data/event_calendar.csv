@@ -1,0 +1,17 @@
+event_id,event_date,event_name,slots_affected,status
+EV001,2024-08-09,Sports Day,snacks,held
+EV002,2024-09-09,Placement Drive,"lunch,snacks",held
+EV003,2024-09-16,Sports Day,"breakfast,lunch,snacks",held
+EV004,2024-10-11,Alumni Meet,"breakfast,lunch,snacks",held
+EV005,2025-02-25,Cultural Night,"lunch,snacks",cancelled_prior_day
+EV006,2025-03-03,Hackathon,snacks,cancelled_same_day
+EV007,2025-04-01,Tech Fest,snacks,cancelled_same_day
+EV008,2025-04-07,Sports Day,"breakfast,lunch,snacks",held
+EV009,2025-08-13,Alumni Meet,snacks,held
+EV010,2026-01-07,Cultural Night,"lunch,snacks",held
+EV011,2026-02-09,Alumni Meet,snacks,held
+EV012,2026-02-18,Sports Day,"lunch,snacks",held
+EV013,2026-03-10,Guest Lecture,"breakfast,lunch,snacks",held
+EV014,2026-03-20,Placement Drive,snacks,cancelled_prior_day
+EV015,2026-09-08,Sports Day,snacks,held
+EV016,2026-09-14,Cultural Night,snacks,held

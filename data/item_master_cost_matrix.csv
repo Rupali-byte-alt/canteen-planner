@@ -1,0 +1,17 @@
+item_id,item_name,meal_slot,price_band,unit_cost,unit_price,shelf_life_hours,salvage_rate,salvage_value,waste_cost_per_unit,goodwill_penalty_per_unit,shortage_cost_per_unit,critical_ratio
+IDLI,Idli (plate),breakfast,low,12.1,29.0,4,0.0,0.0,12.1,8.7,25.6,0.679
+DOSA,Masala Dosa,breakfast,mid,23.3,59.0,4,0.0,0.0,23.3,17.7,53.4,0.696
+PONGAL,Ven Pongal,breakfast,mid,18.9,45.0,4,0.0,0.0,18.9,13.5,39.6,0.677
+POORI,Poori Masala,breakfast,mid,20.4,48.0,3,0.0,0.0,20.4,14.4,42.0,0.673
+VEG_MEALS,Veg Meals,lunch,high,43.7,77.0,5,0.0,0.0,43.7,23.1,56.4,0.563
+BIRYANI,Chicken Biryani,lunch,high,73.3,130.0,6,0.0,0.0,73.3,39.0,95.7,0.566
+CURD_RICE,Curd Rice,lunch,mid,21.5,49.0,5,0.0,0.0,21.5,14.7,42.2,0.662
+EGG_FRIED_RICE,Egg Fried Rice,lunch,high,47.8,92.0,5,0.0,0.0,47.8,27.6,71.8,0.6
+CHAPATI_KURMA,Chapati Kurma,lunch,mid,29.2,60.0,4,0.0,0.0,29.2,18.0,48.8,0.626
+SAMOSA,Samosa,snacks,low,5.7,15.0,5,0.0,0.0,5.7,4.5,13.8,0.708
+MEDU_VADA,Medu Vada,snacks,low,5.0,12.0,4,0.0,0.0,5.0,3.6,10.6,0.679
+VEG_SANDWICH,Veg Sandwich,snacks,mid,24.1,49.0,24,0.3,14.7,9.4,14.7,39.6,0.808
+FRUIT_SALAD,Fruit Salad Cup,snacks,mid,20.8,46.0,6,0.0,0.0,20.8,13.8,39.0,0.652
+COLD_COFFEE,Cold Coffee,snacks,mid,16.5,41.0,8,0.0,0.0,16.5,12.3,36.8,0.69
+TEA,Masala Tea,snacks,low,4.2,12.0,3,0.0,0.0,4.2,3.6,11.4,0.731
+BAJJI,Chilli Bajji,snacks,low,8.6,20.0,3,0.0,0.0,8.6,6.0,17.4,0.669

@@ -1,0 +1,6 @@
+policy_id,policy_name,rule,shortage_multiplier,waste_multiplier
+P1,Manager heuristic,mean of last 4 same-day-type sales x 1.10,1.0,1.0
+P2,Newsvendor service level,forecast quantile at critical_ratio = Cu/(Cu+Co),1.0,1.0
+P3,Lean / waste-averse,forecast quantile with shortage cost x0.5 (tolerates more stock-outs),0.5,1.0
+AT03_a,Mentor penalty x2,P2 with shortage cost x2,2.0,1.0
+AT03_b,Mentor penalty x3,P2 with shortage cost x3,3.0,1.0
