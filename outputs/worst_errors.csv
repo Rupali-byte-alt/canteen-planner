@@ -1,0 +1,4 @@
+service_date,item_id,day_type,units_prepared,units_sold,true_demand,pred,event_flag,rain_mm
+2026-09-16,VEG_MEALS,weekday,215,215,394,174.2,0,0.0
+2026-08-18,VEG_MEALS,weekday,220,220,365,192.7,0,0.0
+2026-09-18,BIRYANI,weekday,255,255,367,195.5,0,0.0

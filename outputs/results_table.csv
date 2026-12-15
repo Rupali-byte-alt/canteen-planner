@@ -1,0 +1,5 @@
+model,MAE_observed,MAE_uncensored_rows,MAE_true_demand,WAPE_true_demand_pct,Bias_true_demand
+B1 seasonal mean,14.37,14.63,18.49,24.15,-4.43
+B2 rolling mean (4),13.76,13.18,18.76,24.5,-5.09
+M1 Poisson regression,13.52,13.64,18.19,23.75,-5.3
+M2 Gradient boosting,12.89,12.48,17.8,23.25,-5.75

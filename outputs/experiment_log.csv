@@ -1,0 +1,5 @@
+timestamp,model,split_cutoff,test_days,n_train,n_test,seed,params,MAE_true_demand
+2026-12-15T14:02:41,B1 seasonal mean,2026-07-02,90,9176,1204,42,,18.49
+2026-12-15T14:02:41,B2 rolling mean (4),2026-07-02,90,9176,1204,42,,18.76
+2026-12-15T14:02:41,M1 Poisson regression,2026-07-02,90,9176,1204,42,,18.19
+2026-12-15T14:02:41,M2 Gradient boosting,2026-07-02,90,9176,1204,42,"{'loss': 'poisson', 'max_iter': 300, 'learning_rate': 0.05, 'max_leaf_nodes': 15, 'categorical_features': 'from_dtype', 'random_state': 42}",17.8
